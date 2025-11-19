@@ -1,0 +1,35 @@
+{
+  "database": {
+    "server": "localhost",
+    "port": 1433,
+    "database": "YourDatabaseName",
+    "username": "your_username",
+    "password": "your_password",
+    "timeout": 30
+  },
+  "schedule": {
+    "run_time": "02:00",
+    "enabled": true
+  },
+  "output": {
+    "directory": "C:\\Reports\\Performance",
+    "date_format": "2006-01-02"
+  },
+  "solutions": [
+    {
+      "solution_set_id": 1,
+      "solution_name": "SolutionA",
+      "enabled": true
+    },
+    {
+      "solution_set_id": 2,
+      "solution_name": "SolutionB",
+      "enabled": true
+    },
+    {
+      "solution_set_id": 3,
+      "solution_name": "SolutionC",
+      "enabled": false
+    }
+  ]
+}
